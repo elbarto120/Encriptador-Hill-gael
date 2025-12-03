@@ -1,5 +1,5 @@
 # Tecnológico de Software
-## Jesus Fernando Castro Hernandez
+## Gael Magaña Chan
 ## Grupo: 1-A 
 ## Materia: Fundamentos de Álgebra
 ## Actividad 21
@@ -21,7 +21,7 @@ Para probar este proyecto localmente:
 
 1.  **Clonar el repositorio:**
     ```bash
-    prueba   
+    https://elbarto120.github.io/Encriptador-Hill-gael/  
     ```
 2.  **Ejecutar:**
     * Navega a la carpeta del proyecto.
